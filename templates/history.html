@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}歷史紀錄{% endblock %}
+{% block styles %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='history.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='Content/font/bootstrap-icons.css') }}">
+{% endblock %}
+{% block content %}
+<div class="container" style="max-width: 980px;">
+  <h2 class="mt-4 mb-3">歷史紀錄</h2>
+
+  <div class="mb-3 d-flex gap-2 align-items-center">
+    <a class="btn btn-outline-primary" href="{{ url_for('pages.fhir_search_page') }}">← 回查詢頁</a>
+    <div class="ms-auto d-flex gap-2 align-items-center">
+      <input id="historySearch" type="search" class="form-control form-control-sm" placeholder="搜尋歷史紀錄…">
+    </div>
+  </div>
+
+  <div class="card shadow-sm history-card">
+    <div class="table-responsive">
+      <table class="table table-hover align-middle history-table mb-0">
+        <thead class="table-light sticky-top">
+          <tr>
+            <th>流水號</th>
+            <th style="min-width: 220px;">標題</th>
+            <th>申請人</th>
+            <th>建立時間</th>
+            <th class="text-end">當次筆數</th>
+            <th class="text-center" style="width: 160px;">操作</th>
+          </tr>
+        </thead>
+        <tbody id="historyTbody">
+          <!-- 由 history.js 動態插入 -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 空狀態 -->
+    <div id="historyEmpty" class="text-center text-muted py-5 d-none">
+      <div class="mb-2">目前沒有歷史紀錄</div>
+      <div class="small">從查詢頁進行一次查詢後，會出現在這裡</div>
+    </div>
+
+    <!-- 載入中 -->
+    <div id="historyLoading" class="text-center py-4">
+      <div class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></div>
+      <span class="ms-2">載入中…</span>
+    </div>
+  </div>
+
+  <!-- 簡單分頁（可選） -->
+  <div class="d-flex justify-content-between align-items-center mt-3">
+    <div id="historyCount" class="text-muted small"></div>
+    <nav>
+      <ul class="pagination pagination-sm mb-0" id="historyPager">
+        <!-- 由 history.js 動態插入 -->
+      </ul>
+    </nav>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>window.fhir_search_page_URL = "{{ url_for('pages.fhir_search_page') }}";</script>
+<script defer  src="{{ url_for('static', filename='Content/Scripts/history.js') }}"></script>
+{% endblock %}

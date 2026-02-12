@@ -1,0 +1,1620 @@
+{
+  "entry": [
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/AF4C2EB21830688C3B3DAC785185EFB97C870DB9",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "3101"
+          }
+        ],
+        "birthDate": "1976-09-25",
+        "deceasedDateTime": "2018-09-21",
+        "gender": "female",
+        "id": "AF4C2EB21830688C3B3DAC785185EFB97C870DB9",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000000114"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:12.363+08:00",
+          "source": "#hj8EuJ2AW8cFSmD7",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/A99003699ED87C8E048213DF8058D1D9DF0ED8C1",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "102"
+          }
+        ],
+        "birthDate": "1974-04-04",
+        "deceasedDateTime": "2018-07-23",
+        "gender": "female",
+        "id": "A99003699ED87C8E048213DF8058D1D9DF0ED8C1",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000000137"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:14.996+08:00",
+          "source": "#sE81Cg6BK0HjLONL",
+          "versionId": "5"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/53976D969A8DF2F0E2EA4310DAFB4724389132E2",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "315"
+          }
+        ],
+        "birthDate": "1949-01-09",
+        "deceasedDateTime": "2020-06-06",
+        "gender": "male",
+        "id": "53976D969A8DF2F0E2EA4310DAFB4724389132E2",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000000242"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:17.541+08:00",
+          "source": "#wV5DnnHmfDLUfv5s",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/9BDA31E32FF8D064C421A2F34E1DAAF09CAA2E11",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "102"
+          }
+        ],
+        "birthDate": "1965-12-04",
+        "deceasedDateTime": "2018-10-21",
+        "gender": "male",
+        "id": "9BDA31E32FF8D064C421A2F34E1DAAF09CAA2E11",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000000439"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:20.520+08:00",
+          "source": "#lZk7ZOpmx3sojenx",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/5AB909360C69A0031C3F7E7110A2A2AC14A753D1",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "528"
+          }
+        ],
+        "birthDate": "1958-10-30",
+        "deceasedDateTime": "2020-04-22",
+        "gender": "female",
+        "id": "5AB909360C69A0031C3F7E7110A2A2AC14A753D1",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000000475"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:23.060+08:00",
+          "source": "#3PAggImDqiKLOBj7",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/70EC1805E8586FC2E6E557C5CA7EABD545633AC6",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "1201"
+          }
+        ],
+        "birthDate": "1970-07-25",
+        "deceasedDateTime": "2019-06-25",
+        "gender": "male",
+        "id": "70EC1805E8586FC2E6E557C5CA7EABD545633AC6",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000000478"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:25.809+08:00",
+          "source": "#uq0HSB5zJ8weciAO",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/BFBD27DAAA808178F6DB38DC739213E12CBF57C7",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "109"
+          }
+        ],
+        "birthDate": "1968-05-06",
+        "deceasedDateTime": "2018-11-20",
+        "gender": "male",
+        "id": "BFBD27DAAA808178F6DB38DC739213E12CBF57C7",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000000563"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:30.892+08:00",
+          "source": "#TCFsO7KbaQlOE4Ez",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/5A90379B62C53C45F4DFF2328250247F12461C84",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "109"
+          }
+        ],
+        "birthDate": "1978-05-28",
+        "deceasedDateTime": "2018-07-26",
+        "gender": "male",
+        "id": "5A90379B62C53C45F4DFF2328250247F12461C84",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000000806"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:33.667+08:00",
+          "source": "#y0mMoMRiWtUH29q3",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/4AE72E815ADC105CC33DE8982EA0A115F69AC981",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "701"
+          }
+        ],
+        "birthDate": "1982-09-21",
+        "deceasedDateTime": "2019-03-27",
+        "gender": "male",
+        "id": "4AE72E815ADC105CC33DE8982EA0A115F69AC981",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000000874"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:36.014+08:00",
+          "source": "#UC7anhZWQcEM4GdZ",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/012C05FA3CA3AB98063320F335DDA96F1B7D4015",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "118"
+          }
+        ],
+        "birthDate": "1972-08-06",
+        "deceasedDateTime": "2018-08-30",
+        "gender": "female",
+        "id": "012C05FA3CA3AB98063320F335DDA96F1B7D4015",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000000993"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:39.003+08:00",
+          "source": "#EzlL6E5ayTesyOX8",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/F46855DA6D019ABC096CE521142450FB1FD6C136",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "102"
+          }
+        ],
+        "birthDate": "1945-05-28",
+        "deceasedDateTime": "2018-08-22",
+        "gender": "male",
+        "id": "F46855DA6D019ABC096CE521142450FB1FD6C136",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001113"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:41.529+08:00",
+          "source": "#GBe7IxGL3iCszJbp",
+          "versionId": "5"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/836A158E8BB40D80F7E8CEA557218A14E810274E",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "3101"
+          }
+        ],
+        "birthDate": "1965-09-26",
+        "deceasedDateTime": "2019-04-11",
+        "gender": "male",
+        "id": "836A158E8BB40D80F7E8CEA557218A14E810274E",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001170"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:44.034+08:00",
+          "source": "#CDvOz2awgUpCX59R",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/D23E0DA91053F12625907D41156AAD39F7185908",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "117"
+          }
+        ],
+        "birthDate": "1967-02-19",
+        "deceasedDateTime": "2018-10-09",
+        "gender": "female",
+        "id": "D23E0DA91053F12625907D41156AAD39F7185908",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001260"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:46.031+08:00",
+          "source": "#tw5WoQfsIEoIyccz",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/3E09049FEB7780A78810D5DE3CEFDBF79BEACD4E",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "528"
+          }
+        ],
+        "birthDate": "1981-11-01",
+        "deceasedDateTime": "2018-11-10",
+        "gender": "female",
+        "id": "3E09049FEB7780A78810D5DE3CEFDBF79BEACD4E",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001306"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:51.482+08:00",
+          "source": "#Av8Qdp9N3Q2hbJJG",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/AD896D2B6B608DF40D919D8D5A3D035498052373",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "703"
+          }
+        ],
+        "birthDate": "1985-06-26",
+        "deceasedDateTime": "2018-10-04",
+        "gender": "female",
+        "id": "AD896D2B6B608DF40D919D8D5A3D035498052373",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001434"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:54.506+08:00",
+          "source": "#fTeqkoZjsK3mkECF",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/9AAC5ACABDE572D3005DA75420817BA1CAEBAE3D",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "315"
+          }
+        ],
+        "birthDate": "1949-07-07",
+        "deceasedDateTime": "2019-05-10",
+        "gender": "male",
+        "id": "9AAC5ACABDE572D3005DA75420817BA1CAEBAE3D",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001459"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:11:56.957+08:00",
+          "source": "#3hlGzjDTUZ2ZW9Jb",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/B921114B1529E098A674EB70964783F6C27F4B99",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "118"
+          }
+        ],
+        "birthDate": "1963-10-12",
+        "deceasedDateTime": "2019-04-11",
+        "gender": "male",
+        "id": "B921114B1529E098A674EB70964783F6C27F4B99",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001490"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:02.195+08:00",
+          "source": "#QWcVfbmeuSw5Lrx5",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/BB67198438FDB04C8B6F24A04F6C70E6CA9DD921",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "1201"
+          }
+        ],
+        "birthDate": "1961-07-14",
+        "deceasedDateTime": "2018-11-12",
+        "gender": "male",
+        "id": "BB67198438FDB04C8B6F24A04F6C70E6CA9DD921",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001599"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:05.923+08:00",
+          "source": "#uy87GSzm4DloI7X3",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/33E0203924C9E8073420429A531C2F38852EEAA4",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "118"
+          }
+        ],
+        "birthDate": "1965-02-17",
+        "deceasedDateTime": "2020-06-07",
+        "gender": "male",
+        "id": "33E0203924C9E8073420429A531C2F38852EEAA4",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001647"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:08.373+08:00",
+          "source": "#zgdIvAahAZrffoMk",
+          "versionId": "5"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/83F481EB692F3DF89092C1EBD2B79962BD042D6E",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "1201"
+          }
+        ],
+        "birthDate": "1984-10-21",
+        "deceasedDateTime": "2019-04-12",
+        "gender": "female",
+        "id": "83F481EB692F3DF89092C1EBD2B79962BD042D6E",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001730"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:10.634+08:00",
+          "source": "#Nj7OpP61eS28okX7",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/D39B937AAC836AEFF58F90F38A206B227988789C",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "3101"
+          }
+        ],
+        "birthDate": "1963-11-04",
+        "deceasedDateTime": "2020-06-11",
+        "gender": "male",
+        "id": "D39B937AAC836AEFF58F90F38A206B227988789C",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001925"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:12.839+08:00",
+          "source": "#UsifudO7UzA6eilk",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/BD718C13FA9333663A2E488A7AA12E68D16B3F24",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "117"
+          }
+        ],
+        "birthDate": "1947-01-05",
+        "deceasedDateTime": "2018-09-03",
+        "gender": "female",
+        "id": "BD718C13FA9333663A2E488A7AA12E68D16B3F24",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000001930"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:17.269+08:00",
+          "source": "#x0dVNP4IAcuCQHci",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/CC977CD3FEE5904447C2140CDC1E568177494BE8",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "117"
+          }
+        ],
+        "birthDate": "1985-06-30",
+        "deceasedDateTime": "2020-05-10",
+        "gender": "male",
+        "id": "CC977CD3FEE5904447C2140CDC1E568177494BE8",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000002051"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:19.709+08:00",
+          "source": "#Js0fJkMPkE8URFKW",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/70ACD0C2425A4AEC291AD97397F112F317AE3B23",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "109"
+          }
+        ],
+        "birthDate": "1959-10-11",
+        "deceasedDateTime": "2019-05-26",
+        "gender": "female",
+        "id": "70ACD0C2425A4AEC291AD97397F112F317AE3B23",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000002094"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:21.963+08:00",
+          "source": "#0csvwAEhHW6vvTvz",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/6CCEF312E1FFEC9A5B66B68404A685A496BC4919",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "3101"
+          }
+        ],
+        "birthDate": "1955-01-21",
+        "deceasedDateTime": "2020-05-31",
+        "gender": "female",
+        "id": "6CCEF312E1FFEC9A5B66B68404A685A496BC4919",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000002361"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:24.750+08:00",
+          "source": "#tjhlA2pMATPBF18d",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/0A52909ED2C79F6BE147F59722831B098570CE7A",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "109"
+          }
+        ],
+        "birthDate": "1967-07-13",
+        "deceasedDateTime": "2020-07-24",
+        "gender": "male",
+        "id": "0A52909ED2C79F6BE147F59722831B098570CE7A",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000002485"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:27.431+08:00",
+          "source": "#9NlOkjFD5KIt7ysV",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/60DC8AF5A0DF5B8C6042DBBE7B8F57605B9A2457",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "703"
+          }
+        ],
+        "birthDate": "1967-10-22",
+        "deceasedDateTime": "2019-04-06",
+        "gender": "male",
+        "id": "60DC8AF5A0DF5B8C6042DBBE7B8F57605B9A2457",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000002779"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:29.655+08:00",
+          "source": "#xM15NJvXTfsKKdOm",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/FCCAABB24DE9F59B2E75BA5406E7C6DBE6893475",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "3101"
+          }
+        ],
+        "birthDate": "1983-11-27",
+        "deceasedDateTime": "2018-11-25",
+        "gender": "male",
+        "id": "FCCAABB24DE9F59B2E75BA5406E7C6DBE6893475",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000002782"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:32.447+08:00",
+          "source": "#xtfrfwYU7nnmBFVK",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/C3E20EF52304F9BEF9EB8AA56FB943EA20B517D6",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "109"
+          }
+        ],
+        "birthDate": "1946-10-19",
+        "deceasedDateTime": "2020-07-21",
+        "gender": "female",
+        "id": "C3E20EF52304F9BEF9EB8AA56FB943EA20B517D6",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000002857"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:34.664+08:00",
+          "source": "#MLpr1FETpSVB6Rck",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/8CCF017858B766F1DFC96AF848E8C65827494B93",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "1201"
+          }
+        ],
+        "birthDate": "1962-03-12",
+        "deceasedDateTime": "2019-01-17",
+        "gender": "female",
+        "id": "8CCF017858B766F1DFC96AF848E8C65827494B93",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000002985"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:37.358+08:00",
+          "source": "#3QUCJXtGxNVrYYBN",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/728D4761BBC55B20FB50272A067C0D86A8D7C968",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "109"
+          }
+        ],
+        "birthDate": "1965-02-10",
+        "deceasedDateTime": "2018-08-27",
+        "gender": "female",
+        "id": "728D4761BBC55B20FB50272A067C0D86A8D7C968",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000002998"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:40.293+08:00",
+          "source": "#UHRTKG6PALkoi21X",
+          "versionId": "5"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/455B61647120DE5FA17B0F6C4DF3DDC3C292C0BE",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "1201"
+          }
+        ],
+        "birthDate": "1954-12-25",
+        "deceasedDateTime": "2020-06-19",
+        "gender": "female",
+        "id": "455B61647120DE5FA17B0F6C4DF3DDC3C292C0BE",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003026"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:43.005+08:00",
+          "source": "#RoQMTnkkkGlVfk8V",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/4EB33C804875ED2D7A0544C7E81C375D3063725F",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "703"
+          }
+        ],
+        "birthDate": "1969-12-12",
+        "deceasedDateTime": "2018-10-14",
+        "gender": "male",
+        "id": "4EB33C804875ED2D7A0544C7E81C375D3063725F",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003046"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:45.876+08:00",
+          "source": "#A9Edetr8qSezOsn6",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/DDAAEF672F9CB472DDC3A84357F05BC59FB91EA1",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "102"
+          }
+        ],
+        "birthDate": "1980-02-03",
+        "deceasedDateTime": "2020-06-02",
+        "gender": "female",
+        "id": "DDAAEF672F9CB472DDC3A84357F05BC59FB91EA1",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003150"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:51.153+08:00",
+          "source": "#a10zt9yKxddM909l",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/0EC926A60A71426410CBC8EF91CEC71B0F173B98",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "117"
+          }
+        ],
+        "birthDate": "1976-04-13",
+        "deceasedDateTime": "2020-07-26",
+        "gender": "female",
+        "id": "0EC926A60A71426410CBC8EF91CEC71B0F173B98",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003226"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:12:55.836+08:00",
+          "source": "#wtorsSeybohdCHSA",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/BF28B0C264A61AE4AF6472F1F5DD586E71251E24",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "118"
+          }
+        ],
+        "birthDate": "1961-03-14",
+        "deceasedDateTime": "2019-03-19",
+        "gender": "female",
+        "id": "BF28B0C264A61AE4AF6472F1F5DD586E71251E24",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003327"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:02.096+08:00",
+          "source": "#Btz96s2870Sni2xb",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/9D056F23F478B243932A59B0094A56B4D6288FCC",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "703"
+          }
+        ],
+        "birthDate": "1985-04-15",
+        "deceasedDateTime": "2019-01-19",
+        "gender": "female",
+        "id": "9D056F23F478B243932A59B0094A56B4D6288FCC",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003369"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:05.093+08:00",
+          "source": "#ATCgY8Z0hkz2XPYo",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/E8CB3337AD09D46EB1A9F669BE49D6DBE7512B8E",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "701"
+          }
+        ],
+        "birthDate": "1973-10-30",
+        "deceasedDateTime": "2019-02-25",
+        "gender": "female",
+        "id": "E8CB3337AD09D46EB1A9F669BE49D6DBE7512B8E",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003392"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:07.790+08:00",
+          "source": "#ZWdactciUNqIWP2G",
+          "versionId": "5"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/5848B0EC0409DAE8FC3A225123D0D5116E5967C5",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "109"
+          }
+        ],
+        "birthDate": "1946-03-28",
+        "deceasedDateTime": "2019-02-03",
+        "gender": "female",
+        "id": "5848B0EC0409DAE8FC3A225123D0D5116E5967C5",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003421"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:13.073+08:00",
+          "source": "#RsZuD1Qjt496ZeQ6",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/395D2474CEAF40F174481FF11B38F44627139530",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "118"
+          }
+        ],
+        "birthDate": "1972-04-06",
+        "deceasedDateTime": "2018-07-23",
+        "gender": "female",
+        "id": "395D2474CEAF40F174481FF11B38F44627139530",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003445"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:15.378+08:00",
+          "source": "#yHxHVKiUYThzECfe",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/C5999F04595B7B9457542065B5E8995EF0F6BB1B",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "315"
+          }
+        ],
+        "birthDate": "1968-05-26",
+        "deceasedDateTime": "2019-04-16",
+        "gender": "female",
+        "id": "C5999F04595B7B9457542065B5E8995EF0F6BB1B",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003548"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:18.092+08:00",
+          "source": "#8zb8OLjTtjEsiCbO",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/A7BF565801745F20AD9CF585FA8C09CCB1E12D9E",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "315"
+          }
+        ],
+        "birthDate": "1977-05-27",
+        "deceasedDateTime": "2020-04-29",
+        "gender": "female",
+        "id": "A7BF565801745F20AD9CF585FA8C09CCB1E12D9E",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003588"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:20.060+08:00",
+          "source": "#A798hfmos50x91eV",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/BADFE072D9DD9C99C5860DC04069D7B6DB461AC0",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "315"
+          }
+        ],
+        "birthDate": "1971-12-31",
+        "deceasedDateTime": "2019-06-08",
+        "gender": "male",
+        "id": "BADFE072D9DD9C99C5860DC04069D7B6DB461AC0",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003664"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:22.949+08:00",
+          "source": "#D4fbJo29hXrUEjBL",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/4FA862087F67E7856540FDE74066442EB48F4FD8",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "3101"
+          }
+        ],
+        "birthDate": "1974-09-20",
+        "deceasedDateTime": "2019-01-17",
+        "gender": "female",
+        "id": "4FA862087F67E7856540FDE74066442EB48F4FD8",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000003695"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:25.263+08:00",
+          "source": "#clstbbYxB4EPmAEz",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/644AD844B7F10B7B52022E23F3F15F2407D25B09",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "701"
+          }
+        ],
+        "birthDate": "1971-08-15",
+        "deceasedDateTime": "2020-06-25",
+        "gender": "female",
+        "id": "644AD844B7F10B7B52022E23F3F15F2407D25B09",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000004049"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:27.745+08:00",
+          "source": "#1FJnprT8Gf1pgOk9",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/505F7CC10AA2554A98052DDA3A932A44856795CD",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "118"
+          }
+        ],
+        "birthDate": "1948-11-05",
+        "deceasedDateTime": "2020-07-11",
+        "gender": "male",
+        "id": "505F7CC10AA2554A98052DDA3A932A44856795CD",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000004194"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:29.978+08:00",
+          "source": "#VZveZpQfqCNHxEWf",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/4969D8336510AC8A00442F16DD19E56D70323969",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "701"
+          }
+        ],
+        "birthDate": "1976-04-03",
+        "deceasedDateTime": "2018-11-08",
+        "gender": "male",
+        "id": "4969D8336510AC8A00442F16DD19E56D70323969",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000004210"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:32.219+08:00",
+          "source": "#tSEb8EOTYYXjSPL8",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/EF799E436813D2B79D2AA15B2FC6B30640E5619C",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "3101"
+          }
+        ],
+        "birthDate": "1966-05-21",
+        "deceasedDateTime": "2018-12-29",
+        "gender": "male",
+        "id": "EF799E436813D2B79D2AA15B2FC6B30640E5619C",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000004305"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:34.278+08:00",
+          "source": "#j9uZrFHVUqtYMB1K",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/5B00BA69533CE5607FC7E5C0C98BA97A8D79F96C",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "3101"
+          }
+        ],
+        "birthDate": "1955-12-26",
+        "deceasedDateTime": "2019-05-08",
+        "gender": "female",
+        "id": "5B00BA69533CE5607FC7E5C0C98BA97A8D79F96C",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000004382"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:37.162+08:00",
+          "source": "#0O8m1JWvYXXLiU8L",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient/8D7699FC316DBD1814DD8301E53433E17F3B4F26",
+      "resource": {
+        "address": [
+          {
+            "postalCode": "528"
+          }
+        ],
+        "birthDate": "1962-02-04",
+        "deceasedDateTime": "2020-04-15",
+        "gender": "female",
+        "id": "8D7699FC316DBD1814DD8301E53433E17F3B4F26",
+        "identifier": [
+          {
+            "value": "A0000000000000000000000000004476"
+          },
+          {
+            "system": "https://build.fhir.org/ig/HL7/fhir-mCODE-ig/",
+            "value": "Cancer Patient"
+          }
+        ],
+        "meta": {
+          "lastUpdated": "2025-09-10T09:13:43.517+08:00",
+          "source": "#i62ENAFd9NnPTxm8",
+          "versionId": "3"
+        },
+        "resourceType": "Patient"
+      },
+      "search": {
+        "mode": "match"
+      }
+    }
+  ],
+  "id": "25ecff9f-8f03-4937-a167-5ef2e8a38033",
+  "link": [
+    {
+      "relation": "self",
+      "url": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir/Patient?_count=50"
+    },
+    {
+      "relation": "next",
+      "url": "https://fhir.com.tw/hapi-fhir-jpaserver-starter/fhir?_getpages=25ecff9f-8f03-4937-a167-5ef2e8a38033&_getpagesoffset=50&_count=50&_pretty=true&_bundletype=searchset"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2025-09-15T14:42:20.098+08:00"
+  },
+  "resourceType": "Bundle",
+  "type": "searchset"
+}

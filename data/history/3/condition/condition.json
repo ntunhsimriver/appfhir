@@ -1,0 +1,11 @@
+{
+  "gender": "",
+  "birthYearFrom": null,
+  "birthYearTo": null,
+  "conditionCodes": [],
+  "conditionDateFrom": "",
+  "conditionDateTo": "",
+  "procedureCodes": [],
+  "medicationCodes": [],
+  "_count": 50
+}

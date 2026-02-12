@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+ 
+{% block title %}健康資料平台 - 登入{% endblock %}
+{% block styles %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='Content/css/login.css') }}">
+{% endblock %} 
+ 
+{% block content %}
+  <div class="card login-card">
+    <h2>登入系統</h2>
+    <div id="message" class="message"></div>
+    <form id="loginForm" class="login-form">
+      <label for="username">帳號</label>
+      <input type="text" id="username" placeholder="請輸入帳號">
+
+      <label for="password">密碼</label>
+      <input type="password" id="password" placeholder="請輸入密碼">
+
+      <button type="submit">登入</button>
+    </form>
+  </div>
+<script src="{{ url_for('static', filename='Content/Scripts/login.js') }}"></script>
+{% endblock %}
+
+
+ 
+ 

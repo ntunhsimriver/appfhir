@@ -1,0 +1,54 @@
+/* 卡片與表格的視覺微調 */
+.history-card {
+  border: 1px solid rgba(0,0,0,.06);
+  border-radius: .75rem;
+  overflow: hidden;
+}
+
+.history-table thead th {
+  font-weight: 600;
+  letter-spacing: .2px;
+  background: #f8f9fa;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.history-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.badge-soft {
+  background: rgba(13,110,253,.08);
+  color: #0d6efd;
+  border: 1px solid rgba(13,110,253,.15);
+  padding: .35rem .5rem;
+  font-weight: 500;
+  border-radius: .5rem;
+}
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .25rem .5rem;
+  border-radius: .5rem;
+}
+
+.btn-icon .bi {
+  font-size: 1rem;
+}
+
+/* sticky header 陰影效果（滾動時更有層次感） */
+.table-responsive {
+  max-height: 60vh;
+}
+
+.table-responsive:has(thead.sticky-top) {
+  scrollbar-gutter: stable;
+}
+
+/* 空狀態對齊 */
+#historyEmpty {
+  border-top: 1px solid rgba(0,0,0,.05);
+}

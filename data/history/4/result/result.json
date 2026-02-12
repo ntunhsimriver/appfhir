@@ -1,0 +1,32 @@
+[
+  {
+    "birthDate": "1970-02-19",
+    "gender": "male",
+    "id": "C0F9D63D8044E2DFD9EE44AC8419B510E3F95A0D",
+    "link": "/api/fhir/patient/C0F9D63D8044E2DFD9EE44AC8419B510E3F95A0D"
+  },
+  {
+    "birthDate": "1978-11-01",
+    "gender": "female",
+    "id": "31A5EC9C10F576DEC7E1BAB618C122A1A0CA1D8D",
+    "link": "/api/fhir/patient/31A5EC9C10F576DEC7E1BAB618C122A1A0CA1D8D"
+  },
+  {
+    "birthDate": "1963-12-05",
+    "gender": "female",
+    "id": "3FF097D4A2ED28658797D9BF8C6E95797DA152C0",
+    "link": "/api/fhir/patient/3FF097D4A2ED28658797D9BF8C6E95797DA152C0"
+  },
+  {
+    "birthDate": "1945-12-17",
+    "gender": "female",
+    "id": "B3D408E86E38FB5EB060DE9F727AAA3600608592",
+    "link": "/api/fhir/patient/B3D408E86E38FB5EB060DE9F727AAA3600608592"
+  },
+  {
+    "birthDate": "1972-02-24",
+    "gender": "female",
+    "id": "2F8017E18079CBF1E2F5A0A8150B020BCB81A8C3",
+    "link": "/api/fhir/patient/2F8017E18079CBF1E2F5A0A8150B020BCB81A8C3"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "template_name": "cc",
+  "created_at": 1756261199,
+  "id": "1756261199_170ae6dd",
+  "groups": [
+    {
+      "text1": "m7, aaa",
+      "text2": "cc",
+      "text3": "other"
+    },
+    {
+      "text1": "m7, gender, aaa",
+      "text2": "cc",
+      "text3": "other"
+    }
+  ],
+  "meta": {}
+}

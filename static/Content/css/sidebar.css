@@ -1,0 +1,12 @@
+.sidenav-item.has-sub > .sidenav-menu {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height .25s ease;
+}
+.sidenav-item.has-sub.open > .sidenav-menu {
+  max-height: 600px; /* 依實際高度調整 */
+}
+
+a {
+  color: #202c50;
+}

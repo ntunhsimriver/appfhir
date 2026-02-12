@@ -1,0 +1,20 @@
+{
+  "template_name": "aa",
+  "created_at": 1756266608,
+  "id": "1756266608_9cdcfcc5",
+  "groups": [
+    {
+      "id": "ID1",
+      "text1": "",
+      "text2": "aa",
+      "text3": "other"
+    },
+    {
+      "id": "ID2",
+      "text1": "m7,gender",
+      "text2": "aa",
+      "text3": "other"
+    }
+  ],
+  "meta": {}
+}

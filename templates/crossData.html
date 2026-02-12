@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}健康資料平台 - 首頁{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='Content/css/crossData.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- 📊 Top 10 Conditions Chart -->
+<!-- ===================== Conditions ===================== -->
+<section class="card" id="top-conditions-section">
+  <!-- Top 10 圖 -->
+  <div class="card-body">
+    <h3>📊 診斷人數計次(前十)</h3>
+    <div id="top10-conditions-chart" style="width:100%;max-width:1200px;"></div>
+    <div id="top10-conditions-status" class="small text-muted" style="margin-top:6px;"></div>
+  </div>
+</section>
+
+<!-- 全量清單 -->
+<div class="custom-padding-top-12px custom-padding-bottom-12px">
+<section class="card" id="conditions-list-section">
+  <div class="card-body">
+    <h3>📋 診斷人數計次清單</h3>
+    <div id="conditions-table-meta" class="text-muted small" style="margin-bottom:8px;"></div>
+    <div id="conditions-table"></div>
+    <div id="conditions-table-status" class="small text-muted" style="margin-top:6px;"></div>
+  </div>
+</section>
+</div>
+
+<!-- ===================== MEDICATIONREQUEST ===================== -->
+<section class="card" id="top-meds-section">
+  <div class="card-body">
+    <h3>💊 用藥人數計次(前十)</h3>
+    <div id="top10-medications-chart" style="width:100%;max-width:1200px;"></div>
+    <div id="top10-medications-status" class="small text-muted" style="margin-top:6px;"></div>
+  </div>
+</section>
+
+<div class="custom-padding-top-12px custom-padding-bottom-12px">
+  <section class="card" id="medications-list-section">
+  <div class="card-body">
+    <h3>📋 用藥人數計次清單</h3>
+    <div id="medications-table-meta" class="text-muted small" style="margin-bottom:8px;"></div>
+    <div id="medications-table"></div>
+    <div id="medications-table-status" class="small text-muted" style="margin-top:6px;"></div>
+  </div>
+</section>
+</div>
+<!-- ===================== OBSERVATION ===================== -->
+<section class="card" id="top-obs-section">
+  <div class="card-body">
+    <h3>🧪 檢驗/檢查人數計次(前十)</h3>
+    <div id="top10-observations-chart" style="width:100%;max-width:1200px;"></div>
+    <div id="top10-observations-status" class="small text-muted" style="margin-top:6px;"></div>
+  </div>
+</section>
+
+<div class="custom-padding-top-12px custom-padding-bottom-12px">
+    <section class="card" id="observations-list-section">
+  <div class="card-body">
+    <h3>📋 檢驗/檢查人數計次清單</h3>
+    <div id="observations-table-meta" class="text-muted small" style="margin-bottom:8px;"></div>
+    <div id="observations-table"></div>
+    <div id="observations-table-status" class="small text-muted" style="margin-top:6px;"></div>
+  </div>
+</section>
+</div>
+
+<!-- ===================== PROCEDURE ===================== -->
+<section class="card" id="top-proc-section">
+  <div class="card-body">
+    <h3>🛠️ 醫療處置人數計次(前十)</h3>
+    <div id="top10-procedures-chart" style="width:100%;max-width:1200px;"></div>
+    <div id="top10-procedures-status" class="small text-muted" style="margin-top:6px;"></div>
+  </div>
+
+</section>
+  <div class="custom-padding-top-12px custom-padding-bottom-12px">
+      <section class="card" id="procedures-list-section">
+    <div class="card-body">
+      <h3>📋 醫療處置人數計次清單</h3>
+      <div id="procedures-table-meta" class="text-muted small" style="margin-bottom:8px;"></div>
+      <div id="procedures-table"></div>
+      <div id="procedures-table-status" class="small text-muted" style="margin-top:6px;"></div>
+    </div>
+  </section>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+  window.COND_CSV_URL = "{{ url_for('static', filename='data/Agg_tables/AgeGender_Condition_cross_full.csv') }}";
+  window.MED_CSV_URL = "{{ url_for('static', filename='data/Agg_tables/AgeGender_MedicationRequest_cross_full.csv') }}";
+  window.OBS_CSV_URL = "{{ url_for('static', filename='data/Agg_tables/AgeGender_Observation_cross_full.csv') }}";
+  window.PROC_CSV_URL = "{{ url_for('static', filename='data/Agg_tables/AgeGender_Procedure_cross_full.csv') }}";
+
+</script>
+<script src="{{ url_for('static', filename='Content/Scripts/crossData.js') }}"></script>
+<script src="{{ url_for('static', filename='Scripts/d3js-7.9.0.js') }}"></script>
+
+{% endblock %}

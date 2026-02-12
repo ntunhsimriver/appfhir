@@ -1,0 +1,108 @@
+body {
+  font-family: 'Segoe UI', 'Noto Sans TC', sans-serif;
+  background-color: #f5f7fa;
+  margin: 0;
+}
+
+header {
+  background-color: #1E88E5;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+header .user-info {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.logout-btn,
+.login-btn {
+  color: white;
+  background: rgba(255,255,255,0.2);
+  padding: 6px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.logout-btn:hover,
+.login-btn:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+main {
+  padding: 30px 40px;
+}
+
+.filters {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 20px;
+  font-size: 16px;
+}
+
+.timeline-wrapper {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+svg {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+#details {
+  /* width: 280px; */
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: rgba(0, 0, 0, 0.75);
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  display: none;
+}
+
+#eventList > div {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.event-circle {
+  stroke: #333;
+  cursor: pointer;
+}
+
+
+#eventList a {
+  word-break: break-all;   /* 強制在任意字元換行 */
+  /* 或者用 word-wrap: break-word; */
+}
+
+#detailPanel{
+  /* width: 280px; */
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-left: 20px;
+}

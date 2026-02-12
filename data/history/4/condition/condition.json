@@ -1,0 +1,15 @@
+{
+  "gender": "",
+  "birthYearFrom": null,
+  "birthYearTo": null,
+  "conditionCodes": [
+    "C502"
+  ],
+  "conditionDateFrom": "",
+  "conditionDateTo": "",
+  "procedureCodes": [],
+  "medicationCodes": [],
+  "page": 2,
+  "pageSize": 40,
+  "_count": 40
+}

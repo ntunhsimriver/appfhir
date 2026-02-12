@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="material-style layout-fixed">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}系統標題{% endblock %}</title>
+
+    <!-- Empire 核心 CSS -->
+     <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/bootstrap-material.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/shreerang-material.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/uikit.css') }}"> 
+
+    <!-- 你原本的其他樣式（如有衝突可逐步關閉測試） -->
+    <!-- <link rel="stylesheet" href="{{ url_for('static', filename='Content/assets/plugins/multi-select/css/multi-select.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Content/assets/fonts/fontawesome/css/fontawesome-all.min.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Content/assets/plugins/animation/css/animate.min.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Content/assets/css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Content/bootstrap-tagsinput/bootstrap-tagsinput.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Content/font/bootstrap-icons.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Content/css/Layout.css') }}">-->
+    <link rel="stylesheet" href="{{ url_for('static', filename='Content/css/base.css') }}"> 
+    <!-- Icon Fonts -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='assets/fonts/ionicons.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='assets/fonts/feather.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Content/font/bootstrap-icons.css') }}">
+    {% block styles %}
+
+
+    {% endblock %}
+</head>
+
+<body>
+    <!-- Pre-loader -->
+    <div class="page-loader">
+        <div class="bg-primary"></div>
+    </div>
+
+    <!-- [ Layout wrapper ] Start -->
+    <div class="layout-wrapper layout-2">
+        <div class="layout-inner">
+
+            <!-- [ Sidebar ] Start -->
+            {% include 'partials/sidebar.html' %}
+            <!-- [ Sidebar ] End -->
+
+            <!-- [ Layout container ] Start -->
+            <div class="layout-container">
+
+                <!-- [ Navbar ] Start -->
+                <nav class="layout-navbar navbar navbar-expand-lg align-items-lg-center bg-blue container-p-x custom-height"
+                    id="layout-navbar">
+                    <a href="{{ url_for('pages.index_page') }}" class="navbar-brand app-brand demo d-lg-none py-0 mr-4">
+                        <!-- <span class="app-brand-logo demo">
+                            <img src="{{ url_for('static', filename='assets/img/logo-dark.png') }}" alt="Logo" class="img-fluid">
+                        </span> -->
+                        <span class="app-brand-text demo font-weight-normal ml-2">系統</span>
+                    </a>
+
+                    <!-- 伸縮側欄按鈕：已移除 d-lg-none，所有尺寸可見 -->
+                    <div class="layout-sidenav-toggle navbar-nav align-items-lg-center mr-auto d-lg-none">
+                        <a class="nav-item nav-link px-0" href="javascript:">
+                            <i class="ion ion-md-menu text-large align-middle"></i>
+                        </a>
+                    </div>
+
+                    <button class="navbar-toggler" type="button" data-toggle="collapse"
+                        data-target="#layout-navbar-collapse">
+                        <!-- <span class="navbar-toggler-icon"></span> -->
+                    </button>
+                    {% if username %}
+                    <div class="navbar-collapse collapse" id="layout-navbar-collapse">
+                        <div class="navbar-nav align-items-lg-center ml-auto">
+                            <div class="demo-navbar-user nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">
+                                    <span class="d-inline-flex flex-lg-row-reverse align-items-center align-middle">
+                                        <!-- <img src="{{ url_for('static', filename='assets/img/avatars/1.png') }}" alt
+                                            class="d-block ui-w-30 rounded-circle"> -->
+                                        <span class="px-1 mr-lg-2 ml-2 ml-lg-0">{{ username or '使用者' }}</span>
+                                    </span>
+                                </a>
+                                <div class="dropdown-menu dropdown-menu-right">
+                                    <!-- <a href="#" class="dropdown-item"><i class="feather icon-user text-muted"></i>
+                                        &nbsp; 我的帳號</a>
+                                    <a href="#" class="dropdown-item"><i class="feather icon-mail text-muted"></i>
+                                        &nbsp; 訊息</a>
+                                    <a href="#" class="dropdown-item"><i class="feather icon-settings text-muted"></i>
+                                        &nbsp; 設定</a> 
+                                    <div class="dropdown-divider"></div>-->
+                                    <a href="{{ url_for('auth.logout') }}" class="dropdown-item"><i
+                                            class="feather icon-power text-danger"></i> &nbsp; 登出</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {% else %}
+                    <div class="navbar-nav align-items-lg-center ml-auto">
+                        <!-- <a class="nav-link " href="#" data-toggle="dropdown">
+                            <span class="d-inline-flex flex-lg-row-reverse align-items-center align-middle">
+                                <a href="{{ url_for('auth.login_page') }}" class="sidenav-link">
+                                    <i class="sidenav-icon feather icon-user">登入</i>
+                                </a>
+                            </span>
+                        </a> -->
+                        <a href="{{ url_for('auth.login_page') }}" class="sidenav-link">
+                                <i class="sidenav-icon feather icon-user">登入</i>
+                        </a>
+                    </div>
+                    {% endif %}
+
+                </nav>
+                <!-- [ Navbar ] End -->
+
+                <!-- [ 主要內容區塊 ] Start -->
+                <div class="layout-content">
+                    <div class="container-fluid flex-grow-1 container-p-y">
+
+                        {% block header %}{% endblock %}
+                        {% block content %}{% endblock %}
+
+                    </div>
+
+                    <!-- Footer -->
+                    <nav class="layout-footer footer bg-white">
+                        <div
+                            class="container-fluid d-flex flex-wrap justify-content-between text-center container-p-x pb-3">
+                            <div class="pt-3">
+                                <span class="footer-text font-weight-semibold">&copy; {{ current_year }}</span>
+                            </div>
+                            <div>
+                                <a href="#" class="footer-link pt-3">關於我們</a>
+                                <a href="#" class="footer-link pt-3 ml-4">幫助</a>
+                                <a href="#" class="footer-link pt-3 ml-4">聯絡</a>
+                                <a href="#" class="footer-link pt-3 ml-4">條款</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+                <!-- [ 主要內容區塊 ] End -->
+
+            </div>
+            <!-- [ Layout container ] End -->
+
+        </div>
+
+        <!-- 手機遮罩：點擊也會收合側欄 -->
+        <div class="layout-overlay layout-sidenav-toggle"></div>
+    </div>
+    <!-- [ Layout wrapper ] End -->
+
+    <!-- JS 資源（順序很重要） -->
+    <script src="{{ url_for('static', filename='assets/js/jquery-3.3.1.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='assets/libs/popper/popper.js') }}"></script>
+    <script src="{{ url_for('static', filename='assets/js/bootstrap.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='assets/js/layout-helpers.js') }}"></script>
+    <script src="{{ url_for('static', filename='assets/js/sidenav.js') }}"></script>
+    <script src="{{ url_for('static', filename='assets/js/material-ripple.js') }}"></script>
+
+    <!-- Empire libs（需要才開） -->
+    <!-- <script src="{{ url_for('static', filename='assets/libs/perfect-scrollbar/perfect-scrollbar.js') }}"></script>
+    <script src="{{ url_for('static', filename='assets/libs/flot/flot.js') }}"></script>
+    <script src="{{ url_for('static', filename='assets/libs/flot/curvedLines.js') }}"></script>
+    <script src="{{ url_for('static', filename='assets/libs/chart-am4/core.js') }}"></script>
+    <script src="{{ url_for('static', filename='assets/libs/chart-am4/charts.js') }}"></script>
+    <script src="{{ url_for('static', filename='assets/libs/chart-am4/animated.js') }}"></script> -->
+
+    <!-- <script src="{{ url_for('static', filename='Content/assets/js/vendor-all.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='Content/assets/plugins/bootstrap/js/bootstrap.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='Content/assets/js/pcoded.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='Content/bootstrap-tagsinput/bootstrap-tagsinput.js') }}"></script>
+    <script src="{{ url_for('static', filename='Scripts/bootstrap.js') }}"></script>
+    <script src="{{ url_for('static', filename='Content/Scripts/base.js') }}"></script> -->
+    <!-- 初始化 Empire layout + 額外保險的伸縮事件 -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (window.layoutHelpers) {
+                window.layoutHelpers.init();
+            }
+
+            // 額外保險：任何 .layout-sidenav-toggle 被點擊時，切換側欄收合/展開
+            document.querySelectorAll('.layout-sidenav-toggle').forEach(function (el) {
+                el.addEventListener('click', function () {
+                    if (window.layoutHelpers && typeof window.layoutHelpers.toggleCollapsed === 'function') {
+                        window.layoutHelpers.toggleCollapsed();
+                    }
+                });
+            });
+        });
+    </script>
+
+    {% block scripts %}{% endblock %}
+</body>
+
+</html>

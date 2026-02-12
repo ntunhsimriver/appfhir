@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container" style="max-width: 960px;">
+  <h2 class="mt-4 mb-3">欄位複選 → 多組文字框（只存最新）</h2>
+
+  <!-- A. 選擇模板 & 載入欄位 -->
+  <div class="card mb-3">
+    <div class="card-body">
+      <div class="row g-2 align-items-end">
+        <div class="col-sm-6">
+          <label class="form-label">選擇模板</label>
+          <div class="d-flex gap-2">
+            <select id="tpl-names" class="form-select"></select>
+          </div>
+          <div class="form-text">選擇後自動載入欄位與「最新一筆」內容。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- B. 欄位清單（可複選） -->
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5 class="card-title">可複選欄位（勾選後可匯入「文字框1」）</h5>
+      <div id="field-box" class="row" style="max-height: 320px; overflow:auto;"></div>
+      <div class="mt-2">
+        <button id="btn-fill-text1" class="btn btn-outline-primary">將勾選欄位填入當前組的文字框1（以逗號分隔）</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- C. 多組文字框（僅儲存最新） -->
+  <div class="card mb-3">
+    <div class="card-body">
+      <div class="d-flex justify-content-between align-items-center">
+        <h5 class="card-title m-0">文字框組合（只保留最新一筆）</h5>
+        <div class="d-flex gap-2">
+          <button id="btn-add-group" class="btn btn-success">新增一組</button>
+          <button id="btn-save-latest" class="btn btn-primary">儲存（覆蓋最新）</button>
+        </div>
+      </div>
+      <div id="groups" class="mt-3"></div>
+    </div>
+  </div>
+
+  <pre id="out" class="p-3 border rounded" style="min-height:80px;background:#f8f9fa;"></pre>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='Content/Scripts/field_selector.js') }}"></script>
+{% endblock %}

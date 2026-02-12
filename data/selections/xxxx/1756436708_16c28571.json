@@ -1,0 +1,20 @@
+{
+  "template_name": "xxxx",
+  "created_at": 1756436708,
+  "id": "1756436708_16c28571",
+  "groups": [
+    {
+      "id": "ID1",
+      "text1": "234",
+      "text2": "xxxx",
+      "text3": "other"
+    },
+    {
+      "id": "ID2",
+      "text1": "34",
+      "text2": "xxxx",
+      "text3": "other"
+    }
+  ],
+  "meta": {}
+}

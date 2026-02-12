@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block title %}FHIR Data 工具{% endblock %}
+
+{% block styles %}
+
+<link rel="stylesheet" href="{{ url_for('static', filename='Content/css/fhir_search.css') }}">
+
+{% endblock %}
+
+{% block content %}
+<div class="container">
+
+  <div class="card">
+    <h2>讀取資源 <span class="tag">GET</span></h2>
+    <div class="row">
+      <label>Resource Type</label>
+      <input id="get-type" type="text" placeholder="例如：Patient、Observation" value="Patient">
+    </div>
+    <div class="row">
+      <label>Resource ID</label>
+      <input id="get-id" type="text" placeholder="例如：12345 或 Liang" value="Liang">
+    </div>
+    <div>
+      <button id="btn-get" class="btn">取得資源</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>結果</h2>
+    <div id="result" class="result">尚未查詢</div>
+    <div id="meta" class="muted"></div>
+  </div>
+
+  <div class="card">
+    <h2>搜尋 <span class="tag">SEARCH</span></h2>
+    <div class="row">
+      <label>Resource Type</label>
+      <input id="search-type" type="text" placeholder="例如：Patient、Observation" value="Patient">
+    </div>
+
+    <div class="row" style="align-items:start;">
+      <label>查詢參數</label>
+      <div style="width:100%;">
+        <div id="kv-list" class="kv-grid">
+          <input type="text" placeholder="key（例如 name、identifier）">
+          <input type="text" placeholder="value（例如 Liang）">
+          <button class="btn secondary" onclick="addKV()">＋</button>
+        </div>
+        <div class="muted" style="margin-top:6px;">可加入多組 key/value，將會拼成查詢字串。</div>
+      </div>
+    </div>
+
+    <div>
+      <button id="btn-search" class="btn">搜尋</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>寫入/更新 <span class="tag">PUT (Upsert)</span></h2>
+    <div class="row">
+      <label>Resource Type</label>
+      <input id="put-type" type="text" value="Patient">
+    </div>
+    <div class="row">
+      <label>Resource ID</label>
+      <input id="put-id" type="text" value="Liang">
+    </div>
+    <div class="row" style="align-items:start;">
+      <label>Resource JSON</label>
+      <textarea id="put-json" spellcheck="false">{
+  "resourceType": "Patient",
+  "id": "Liang",
+  "name": [{"use":"official","family":"Liang","given":["Shin"]}],
+  "gender": "male"
+}</textarea>
+    </div>
+    <div>
+      <button id="btn-put" class="btn">送出 PUT</button>
+      <button id="btn-sample" class="btn secondary">載入 Patient 範例</button>
+    </div>
+  </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='Content/Scripts/fhirdata.js') }}"></script>
+{% endblock %}

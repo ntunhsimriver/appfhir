@@ -1,0 +1,114 @@
+{% block styles %}
+
+<link rel="stylesheet" href="{{ url_for('static', filename='Content/css/sidebar.css') }}">
+
+{% endblock %}
+
+<!-- Sidebar 側邊欄 - 使用 Empire 樣式整合 -->
+<div id="layout-sidenav" class="layout-sidenav sidenav sidenav-vertical bg-white logo-blue">
+  <!-- 標誌區塊 -->
+  <div class="app-brand demo">
+    <a href="{{ url_for('pages.index_page') }}" class="app-brand-link">
+      <span class="app-brand-logo demo"></span>
+      <span class="app-brand-text demo sidenav-text font-weight-normal ml-2">資料平台系統</span>
+    </a>
+    <a href="javascript:" class="layout-sidenav-toggle sidenav-link text-large ml-auto">
+      <i class="ion ion-md-menu align-middle"></i>
+    </a>
+  </div>
+
+  <div class="sidenav-divider mt-0"></div>
+
+  <!-- 導覽選單 -->
+  <ul class="sidenav-inner py-1">
+
+    <li class="sidenav-item {% if request.path == url_for('pages.index_page') %}active{% endif %}">
+      <a href="{{ url_for('pages.index_page') }}" class="sidenav-link">
+        <i class="sidenav-icon feather icon-home"></i>
+        <div>首頁</div>
+      </a>
+    </li>
+
+
+
+    {% if username %}
+    <li class="sidenav-item {% if request.path == url_for('pages.timeline') %}active{% endif %}">
+      <a href="{{ url_for('pages.timeline') }}" class="sidenav-link">
+        <i class="sidenav-icon feather icon-clock"></i>
+        <div>個案歷程(絕對時間)</div>
+      </a>
+    </li>
+
+    <li class="sidenav-item {% if request.path == url_for('pages.relativetime') %}active{% endif %}">
+      <a href="{{ url_for('pages.relativetime') }}" class="sidenav-link">
+        <i class="sidenav-icon feather icon-sliders"></i>
+        <div>個案歷程(相對時間)</div>
+      </a>
+    </li>
+
+    <li class="sidenav-item {% if request.path == url_for('pages.crossData_page') %}active{% endif %}">
+      <a href="{{ url_for('pages.crossData_page') }}" class="sidenav-link">
+        <i class="sidenav-icon feather icon-file-text"></i>
+        <div>統計報表</div>
+      </a>
+    </li>
+
+
+
+  <!-- 管理父層 -->
+  <li class="sidenav-item has-sub {% if request.path in [url_for('pages.dataUpdate'), url_for('pages.tpl_builder'), url_for('pages.field_selector'), url_for('pages.apply_template_page'), url_for('pages.fhir_search_page') , url_for('pages.history')] %}open{% endif %}">
+    <a href="javascript:void(0)" class="sidenav-link sidenav-toggle">
+      <i class="sidenav-icon feather icon-settings"></i>
+      <div>管理</div>
+    </a>
+     <ul class="sidenav-menu">
+        <li class="sidenav-item {% if request.path == url_for('pages.dataUpdate') %}active{% endif %}">
+      <a href="{{ url_for('pages.dataUpdate') }}" class="sidenav-link">
+        <i class="sidenav-icon feather icon-refresh-cw"></i>
+        <div>更新資料</div>
+      </a>
+    </li>
+    <li class="sidenav-item {% if request.path == url_for('pages.tpl_builder') %}active{% endif %}">
+      <a href="{{ url_for('pages.tpl_builder') }}" class="sidenav-link">
+        <i class="sidenav-icon feather icon-file-plus"></i>
+        <div>建立模板</div>
+      </a>
+    </li>
+
+    <li class="sidenav-item {% if request.path == url_for('pages.field_selector') %}active{% endif %}">
+      <a href="{{ url_for('pages.field_selector') }}" class="sidenav-link">
+        <i class="sidenav-icon feather icon-check-square"></i>
+        <div>選取欄位</div>
+      </a>
+    </li>
+
+    <li class="sidenav-item {% if request.path == url_for('pages.apply_template_page') %}active{% endif %}">
+      <a href="{{ url_for('pages.apply_template_page') }}" class="sidenav-link">
+        <i class="sidenav-icon feather icon-upload-cloud"></i>
+        <div>選擇模板與上傳資料</div>
+      </a>
+    </li>
+
+   
+      <li class="sidenav-item {% if request.path == url_for('pages.fhir_search_page') %}active{% endif %}">
+        <a href="{{ url_for('pages.fhir_search_page') }}" class="sidenav-link">
+          <i class="sidenav-icon feather icon-search"></i>
+          <div>深度搜尋</div>
+        </a>
+      </li>
+      <li class="sidenav-item {% if request.path == url_for('pages.history') %}active{% endif %}">
+        <a href="{{ url_for('pages.history') }}" class="sidenav-link">
+          <i class="sidenav-icon bi bi-archive"></i>
+          <div>歷史紀錄</div>
+        </a>
+      </li>
+    </ul>
+  </li>
+    {% endif %}
+
+  </ul>
+</div>
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='Content/Scripts/sidebar.js') }}"></script>
+{% endblock %}

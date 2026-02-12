@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block title %}病人事件時間軸{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='Content/css/dataUpdate.css') }}">
+{% endblock %}
+
+{% block content %}
+<!-- 在你的 index.html 內容適當位置放按鈕 -->
+       <h5><b class="f-w-600"><span class="badge badge-secondary custom-font-size18">資料更新</span>一鍵更新按鈕</b></h5>
+<div class="row">
+  <div class="col-sm-12">
+    <div class="card">
+      <h3>個案歷程更新</h3>
+        <p>
+          點擊"個案歷程更新"時，個案歷程資料將會更新。 <span> 最後更新時間 : <span id="last-main2" class="custom-text-muted">讀取中…</span></span></span>
+          <div>
+            <button id="btn-run" class="btn btn-primary">更新資料</button>
+            <pre id="out" class="mt-3 p-2 border rounded" style="min-height:80px;background:#f8f9fa;"></pre>
+          </div>
+        </p>
+      </div>
+
+  </div>
+</div>
+
+
+<div class="row">
+  <div class="col-sm-12">
+    <div class="card">
+      <h3>統計報表更新</h3>
+        <p>
+          <div class="custom-font-weight-600 custom-text-red">
+            請先點擊<span class="red">個案歷程更新</red> 再點擊統計報表更新
+          </div>
+          <div class="custom-font-weight-600 custom-text-red">
+            點擊"統計報表更新"時，統計報表資料將會更新。<span> 最後更新時間 : <span id="last-agg" class="custom-text-muted">讀取中…</span></span>
+          </div>
+          <div>
+            <button id="btn-agg" onclick="runAggregate()" class="btn btn-primary">更新資料</button>
+          </div>
+        </p>
+    </div>
+  </div>
+</div>
+
+
+
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+  window.W_ENDPOINTS = {
+    export: "{{ url_for('api_w.export') }}",          // -> /api/export
+    main: "{{ url_for('api_w.main_table') }}",       // 例如 /api/main_table
+    status: "{{ url_for('api_w.data_status') }}"   // 新增：狀態 API
+  };
+</script>
+<script defer src="{{ url_for('static', filename='Content/Scripts/dataUpdate.js') }}"></script>
+{% endblock %}

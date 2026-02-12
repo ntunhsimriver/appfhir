@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}病人事件時間軸{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='Content/css/timeline.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="controls">
+  <label>顯示筆數：
+    <select id="limitSelect"></select>
+  </label>
+</div>
+
+<div style="display: flex; gap: 20px;">
+  <svg width="1600" height="500"></svg>
+</div>
+
+<div style="display: flex; padding-top: 20px;">
+  <div id="details" style="display: none;">
+    <h3>事件詳情</h3>
+    <div id="eventList">請點擊事件圖示查看</div>
+  </div>
+    <div id="detailPanel" style="display: none;"></div>
+</div>
+<!-- <div style="display: flex;">
+
+</div> -->
+<!-- <div id="tooltip"></div> -->
+{% endblock %}
+
+{% block scripts %}
+<script defer src="{{ url_for('static', filename='Content/Scripts/timeline.js') }}"></script>
+<script src="{{ url_for('static', filename='d3.v7.min.js') }}"></script>
+{% endblock %}

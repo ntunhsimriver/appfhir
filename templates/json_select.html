@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container" style="max-width: 920px;">
+  <h2 class="mt-4 mb-3">JSON 清單多選、上傳、預設管理 & 專案設定儲存</h2>
+
+  <!-- 1) 專案選擇 -->
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5 class="card-title">選擇專案</h5>
+      <div class="row g-2 align-items-end">
+        <div class="col-sm-4">
+          <label class="form-label">Project ID</label>
+          <input id="project-id" class="form-control" placeholder="例如：123 或 demo_proj">
+        </div>
+        <div class="col-sm-8">
+          <button id="btn-load-latest" class="btn btn-outline-primary">載入此專案「上次選取」</button>
+          <button id="btn-load-list" class="btn btn-outline-secondary ms-2">載入此專案歷史清單</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2) 選擇預設 JSON -->
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5 class="card-title">選擇預設 JSON</h5>
+      <div class="row g-2 align-items-end">
+        <div class="col-sm-6">
+          <label class="form-label">預設清單</label>
+          <select id="preset" class="form-select"></select>
+        </div>
+        <div class="col-sm-6">
+          <button id="btn-load-presets" class="btn btn-outline-secondary">重新載入預設清單</button>
+          <button id="btn-apply-preset" class="btn btn-primary ms-2">套用預設</button>
+        </div>
+      </div>
+      <div class="form-text mt-2">若此清單沒有你要的，可以在下方建立新的「命名預設」。</div>
+    </div>
+  </div>
+
+  <!-- 3) 建立命名預設 -->
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5 class="card-title">建立「命名預設」</h5>
+      <div class="row g-2">
+        <div class="col-sm-4">
+          <label class="form-label">預設名稱（英數/底線/連字號）</label>
+          <input id="preset-name" class="form-control" placeholder="ex: drugs_2025Q3">
+        </div>
+        <div class="col-sm-5">
+          <label class="form-label">JSON 檔（內容需為 list）</label>
+          <input id="preset-file" type="file" accept=".json,application/json" class="form-control">
+        </div>
+        <div class="col-sm-3 d-flex align-items-end">
+          <div class="form-check me-3">
+            <input class="form-check-input" type="checkbox" id="preset-overwrite">
+            <label class="form-check-label" for="preset-overwrite">允許覆寫</label>
+          </div>
+          <button id="btn-create-preset" class="btn btn-success">建立並套用</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4) 匿名上傳（僅本次 session 覆寫） -->
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5 class="card-title">上傳匿名 JSON（僅本次使用）</h5>
+      <div class="row g-2 align-items-end">
+        <div class="col-sm-8">
+          <input id="file" type="file" accept=".json,application/json" class="form-control">
+        </div>
+        <div class="col-sm-4">
+          <button id="btn-upload" class="btn btn-outline-primary">上傳並套用</button>
+          <button id="btn-reset" class="btn btn-outline-warning ms-2">恢復系統預設</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5) 使用區：多選下拉 + 分隔符號 -->
+  <div class="mb-3">
+    <label for="multi" class="form-label">可複選下拉（Ctrl / Shift 複選）</label>
+    <select id="multi" class="form-select" multiple size="10" aria-label="multi select"></select>
+    <div class="form-text">資料來源：<span id="source-badge" class="badge bg-secondary">-</span></div>
+  </div>
+
+  <div class="mb-3">
+    <label for="sep" class="form-label">分隔符號</label>
+    <input id="sep" class="form-control" value="," placeholder="例如：, 或 | 或 空白">
+  </div>
+
+  <div class="d-flex gap-2">
+    <button id="btn-refresh" class="btn btn-outline-secondary">重新載入清單</button>
+    <button id="btn-join" class="btn btn-primary">送出串接</button>
+  </div>
+
+  <!-- 6) 儲存目前選取為專案設定 -->
+  <div class="card my-4">
+    <div class="card-body">
+      <h5 class="card-title">儲存目前選取（專案設定）</h5>
+      <div class="row g-2 align-items-end">
+        <div class="col-sm-6">
+          <label class="form-label">設定名稱（可空白）</label>
+          <input id="cfg-name" class="form-control" placeholder="例如：2025Q3_欄位集">
+        </div>
+        <div class="col-sm-6">
+          <button id="btn-save-cfg" class="btn btn-success">儲存</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7) 專案歷史設定（可套用） -->
+  <div class="card mb-4">
+    <div class="card-body">
+      <h5 class="card-title">歷史設定（此專案）</h5>
+      <div class="row g-2 align-items-end">
+        <div class="col-sm-8">
+          <select id="cfg-list" class="form-select" size="6"></select>
+        </div>
+        <div class="col-sm-4">
+          <button id="btn-apply-cfg" class="btn btn-primary">套用選取設定</button>
+        </div>
+      </div>
+      <div class="form-text">同一專案可以建立多個設定檔（JSON）。</div>
+    </div>
+  </div>
+
+  <hr class="my-4" />
+  <pre id="out" class="p-3 border rounded" style="min-height: 100px; background:#f8f9fa; white-space: pre-wrap;"></pre>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='Content/Scripts/json_select.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}健康資料平台 - 首頁{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='Content/css/index.css') }}">
+{% endblock %}
+
+{% block content %}
+<!-- <section class="welcome">
+  <h2>歡迎來到健康資料平台</h2>
+  <p>探索病人的健康事件與醫療資訊。</p>
+</section> -->
+
+<section>
+  <h3>彙整資料表</h3>
+  <div id="tablesRoot" class="tables-grid">
+    <!-- JS 會把每個 CSV 轉成一張卡片表格插進來 -->
+    <p>資料載入中...</p>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='Scripts/d3js-7.9.0.js') }}"></script>
+<script>
+  // 列出要載入的 8 份 CSV（檔名以你的目錄為準）
+  window.CSV_FILES = [
+    { title: "年齡族群",          path: "{{ url_for('static', filename='data/Agg_tables/age_gender_cross.csv') }}" }, // (age_gender_cross)
+    { title: "基本統計",               path: "{{ url_for('static', filename='data/Agg_tables/basic_stats.csv') }}" },  //(basic_stats)
+    { title: "診斷統計",     path: "{{ url_for('static', filename='data/Agg_tables/Condition_basic_stats.csv') }}" }, //(Condition_basic_stats)
+    { title: "死亡年份分佈",      path: "{{ url_for('static', filename='data/Agg_tables/death_year_table.csv') }}" }, //(death_year_table)
+    { title: "就醫統計",     path: "{{ url_for('static', filename='data/Agg_tables/Encounter_basic_stats.csv') }}" }, //(Encounter_basic_stats)
+    { title: "用藥統計", path: "{{ url_for('static', filename='data/Agg_tables/MedicationRequest_basic_stats.csv') }}" }, // (MedicationRequest_basic_stats)
+    { title: "檢驗觀察",   path: "{{ url_for('static', filename='data/Agg_tables/Observation_basic_stats.csv') }}" }, // (Observation_basic_stats)
+    { title: "醫療機構",  path: "{{ url_for('static', filename='data/Agg_tables/Organization_basic_stats.csv') }}" }, // (Organization_basic_stats)
+    { title: "處置統計",     path: "{{ url_for('static', filename='data/Agg_tables/Procedure_basic_stats.csv') }}" } // (Procedure_basic_stats)
+  ];
+</script>
+<script src="{{ url_for('static', filename='Content/Scripts/index.js') }}"></script>
+{% endblock %}

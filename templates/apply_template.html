@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container" style="max-width: 960px;">
+  <h2 class="mt-4 mb-3">套用樣板（groups → 產生 ID 與雜湊字串）</h2>
+
+  <!-- A. 選擇樣板（自動載入最新 groups） -->
+  <div class="card mb-3">
+    <div class="card-body">
+      <div class="row g-2 align-items-end">
+        <div class="col-sm-6">
+          <label class="form-label">樣板名稱</label>
+          <div class="d-flex gap-2">
+            <select id="tpl-names" class="form-select"></select>
+          </div>
+        </div>
+      </div>
+      <div class="form-text" id="groups-info">（尚未載入 groups）</div>
+
+      <!-- 新增：樣板最新 groups 的預覽（與轉換結果分開） -->
+      <pre id="tpl-out" class="p-3 border rounded mt-2" style="min-height: 120px; background:#f8f9fa; white-space: pre-wrap;"></pre>
+    </div>
+  </div>
+
+  <!-- B. 上傳資料 JSON -->
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5 class="card-title">上傳資料檔（JSON 陣列）</h5>
+      <input id="file" type="file" accept=".json,application/json" class="form-control">
+      <div class="form-text">檔案內容需為 <code>[{...}, {...}]</code> 形式；欄位名稱請對應到 groups 的 text1 列出的欄位。</div>
+      <div class="mt-3">
+        <button id="btn-apply" class="btn btn-success" disabled>開始轉換</button>
+        <a id="btn-download" class="btn btn-outline-primary disabled ms-2" download="result.json">下載結果</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- C. 轉換結果（獨立顯示區） -->
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5 class="card-title">轉換結果預覽</h5>
+      <pre id="apply-out" class="p-3 border rounded" style="min-height: 120px; background:#f8f9fa; white-space: pre-wrap;"></pre>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='Content/Scripts/apply_template.js') }}"></script>
+{% endblock %}

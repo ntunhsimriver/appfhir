@@ -1,0 +1,38 @@
+{
+  "template_name": "aa",
+  "created_at": 1756200708,
+  "id": "1756200708_2c408559",
+  "groups": [
+    {
+      "text1": "m3, m5, m7",
+      "text2": "table1",
+      "text3": "aa77888"
+    },
+    {
+      "text1": "m1",
+      "text2": "aa",
+      "text3": "other"
+    },
+    {
+      "text1": "m2",
+      "text2": "aa",
+      "text3": "other"
+    },
+    {
+      "text1": "",
+      "text2": "aa",
+      "text3": "other"
+    },
+    {
+      "text1": "",
+      "text2": "aa",
+      "text3": "other"
+    },
+    {
+      "text1": "",
+      "text2": "aa",
+      "text3": "other"
+    }
+  ],
+  "meta": {}
+}

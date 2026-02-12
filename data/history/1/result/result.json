@@ -1,0 +1,176 @@
+[
+  {
+    "birthDate": "1976-09-25",
+    "gender": "female",
+    "id": "AF4C2EB21830688C3B3DAC785185EFB97C870DB9",
+    "link": "/api/fhir/patient/AF4C2EB21830688C3B3DAC785185EFB97C870DB9"
+  },
+  {
+    "birthDate": "1972-08-06",
+    "gender": "female",
+    "id": "012C05FA3CA3AB98063320F335DDA96F1B7D4015",
+    "link": "/api/fhir/patient/012C05FA3CA3AB98063320F335DDA96F1B7D4015"
+  },
+  {
+    "birthDate": "1981-11-01",
+    "gender": "female",
+    "id": "3E09049FEB7780A78810D5DE3CEFDBF79BEACD4E",
+    "link": "/api/fhir/patient/3E09049FEB7780A78810D5DE3CEFDBF79BEACD4E"
+  },
+  {
+    "birthDate": "1984-10-21",
+    "gender": "female",
+    "id": "83F481EB692F3DF89092C1EBD2B79962BD042D6E",
+    "link": "/api/fhir/patient/83F481EB692F3DF89092C1EBD2B79962BD042D6E"
+  },
+  {
+    "birthDate": "1947-01-05",
+    "gender": "female",
+    "id": "BD718C13FA9333663A2E488A7AA12E68D16B3F24",
+    "link": "/api/fhir/patient/BD718C13FA9333663A2E488A7AA12E68D16B3F24"
+  },
+  {
+    "birthDate": "1959-10-11",
+    "gender": "female",
+    "id": "70ACD0C2425A4AEC291AD97397F112F317AE3B23",
+    "link": "/api/fhir/patient/70ACD0C2425A4AEC291AD97397F112F317AE3B23"
+  },
+  {
+    "birthDate": "1955-01-21",
+    "gender": "female",
+    "id": "6CCEF312E1FFEC9A5B66B68404A685A496BC4919",
+    "link": "/api/fhir/patient/6CCEF312E1FFEC9A5B66B68404A685A496BC4919"
+  },
+  {
+    "birthDate": "1962-03-12",
+    "gender": "female",
+    "id": "8CCF017858B766F1DFC96AF848E8C65827494B93",
+    "link": "/api/fhir/patient/8CCF017858B766F1DFC96AF848E8C65827494B93"
+  },
+  {
+    "birthDate": "1965-02-10",
+    "gender": "female",
+    "id": "728D4761BBC55B20FB50272A067C0D86A8D7C968",
+    "link": "/api/fhir/patient/728D4761BBC55B20FB50272A067C0D86A8D7C968"
+  },
+  {
+    "birthDate": "1973-10-30",
+    "gender": "female",
+    "id": "E8CB3337AD09D46EB1A9F669BE49D6DBE7512B8E",
+    "link": "/api/fhir/patient/E8CB3337AD09D46EB1A9F669BE49D6DBE7512B8E"
+  },
+  {
+    "birthDate": "1946-03-28",
+    "gender": "female",
+    "id": "5848B0EC0409DAE8FC3A225123D0D5116E5967C5",
+    "link": "/api/fhir/patient/5848B0EC0409DAE8FC3A225123D0D5116E5967C5"
+  },
+  {
+    "birthDate": "1972-04-06",
+    "gender": "female",
+    "id": "395D2474CEAF40F174481FF11B38F44627139530",
+    "link": "/api/fhir/patient/395D2474CEAF40F174481FF11B38F44627139530"
+  },
+  {
+    "birthDate": "1974-09-20",
+    "gender": "female",
+    "id": "4FA862087F67E7856540FDE74066442EB48F4FD8",
+    "link": "/api/fhir/patient/4FA862087F67E7856540FDE74066442EB48F4FD8"
+  },
+  {
+    "birthDate": "1955-12-26",
+    "gender": "female",
+    "id": "5B00BA69533CE5607FC7E5C0C98BA97A8D79F96C",
+    "link": "/api/fhir/patient/5B00BA69533CE5607FC7E5C0C98BA97A8D79F96C"
+  },
+  {
+    "birthDate": "1962-02-04",
+    "gender": "female",
+    "id": "8D7699FC316DBD1814DD8301E53433E17F3B4F26",
+    "link": "/api/fhir/patient/8D7699FC316DBD1814DD8301E53433E17F3B4F26"
+  },
+  {
+    "birthDate": "1955-01-21",
+    "gender": "female",
+    "id": "627810C006B9005B0F0577ED6499B05FD6C161BF",
+    "link": "/api/fhir/patient/627810C006B9005B0F0577ED6499B05FD6C161BF"
+  },
+  {
+    "birthDate": "1966-02-13",
+    "gender": "female",
+    "id": "E1B20CC38363B9E35415C6DA9ED48F925FF6CF9F",
+    "link": "/api/fhir/patient/E1B20CC38363B9E35415C6DA9ED48F925FF6CF9F"
+  },
+  {
+    "birthDate": "1957-03-06",
+    "gender": "female",
+    "id": "D3C73605681C14F6C00014D5C54BED0BB8929005",
+    "link": "/api/fhir/patient/D3C73605681C14F6C00014D5C54BED0BB8929005"
+  },
+  {
+    "birthDate": "1963-02-23",
+    "gender": "female",
+    "id": "8FC36F3D22D4F73DD83BDE446C566E0AFBD8572E",
+    "link": "/api/fhir/patient/8FC36F3D22D4F73DD83BDE446C566E0AFBD8572E"
+  },
+  {
+    "birthDate": "1945-12-25",
+    "gender": "female",
+    "id": "E974A8893A670AD39C608D757CE03B5989A0BFF9",
+    "link": "/api/fhir/patient/E974A8893A670AD39C608D757CE03B5989A0BFF9"
+  },
+  {
+    "birthDate": "1946-07-17",
+    "gender": "female",
+    "id": "20FB6E9CE768450687A7F54A60A25360B356CF5D",
+    "link": "/api/fhir/patient/20FB6E9CE768450687A7F54A60A25360B356CF5D"
+  },
+  {
+    "birthDate": "1970-11-25",
+    "gender": "female",
+    "id": "E7603F81BF2393BEF729D1291678E4E81F766BB2",
+    "link": "/api/fhir/patient/E7603F81BF2393BEF729D1291678E4E81F766BB2"
+  },
+  {
+    "birthDate": "1978-11-01",
+    "gender": "female",
+    "id": "31A5EC9C10F576DEC7E1BAB618C122A1A0CA1D8D",
+    "link": "/api/fhir/patient/31A5EC9C10F576DEC7E1BAB618C122A1A0CA1D8D"
+  },
+  {
+    "birthDate": "1977-09-03",
+    "gender": "female",
+    "id": "E04DE3C73111BFDE35F45FB2D9631D6567640825",
+    "link": "/api/fhir/patient/E04DE3C73111BFDE35F45FB2D9631D6567640825"
+  },
+  {
+    "birthDate": "1963-12-05",
+    "gender": "female",
+    "id": "3FF097D4A2ED28658797D9BF8C6E95797DA152C0",
+    "link": "/api/fhir/patient/3FF097D4A2ED28658797D9BF8C6E95797DA152C0"
+  },
+  {
+    "birthDate": "1960-03-24",
+    "gender": "female",
+    "id": "7B3DE75BF7A005906CB7B1E701CC214C2E1EBA25",
+    "link": "/api/fhir/patient/7B3DE75BF7A005906CB7B1E701CC214C2E1EBA25"
+  },
+  {
+    "birthDate": "1972-06-10",
+    "gender": "female",
+    "id": "F36E2B831F618516D5FB1BBB35DCDA74E3EC70C1",
+    "link": "/api/fhir/patient/F36E2B831F618516D5FB1BBB35DCDA74E3EC70C1"
+  },
+  {
+    "birthDate": "1945-12-17",
+    "gender": "female",
+    "id": "B3D408E86E38FB5EB060DE9F727AAA3600608592",
+    "link": "/api/fhir/patient/B3D408E86E38FB5EB060DE9F727AAA3600608592"
+  },
+  {
+    "birthDate": "1972-02-24",
+    "gender": "female",
+    "id": "2F8017E18079CBF1E2F5A0A8150B020BCB81A8C3",
+    "link": "/api/fhir/patient/2F8017E18079CBF1E2F5A0A8150B020BCB81A8C3"
+  }
+]
